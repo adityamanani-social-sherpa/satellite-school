@@ -147,6 +147,16 @@ h2,.pc h3{text-wrap:balance}.vd .play{left:auto!important;right:12px!important;t
 .hero .card{padding:22px 24px}.hero .card h2{font-size:28px;margin-bottom:6px}.hero .card .sub{margin-bottom:14px}.hero .card>label:not(.chk){margin-bottom:14px}.hero .card input:not([type=checkbox]),.hero .card select{height:42px;margin-top:6px}.hero .card .chk{margin-bottom:12px}.hero .card .full{height:44px}.hero .card .ok{margin-top:10px}
 }
 figure img,.why,.pc>img,.mid img,.cta .kid{background-color:#e6eae9}.why.ico{background:#f7f7f7}
+/* Hero form fills the banner top to bottom with the same gap on every side */
+@media(min-width:1201px){
+.hero .card{top:28px!important;right:28px!important;bottom:28px!important;height:auto;transform:none!important;padding:28px;align-content:space-between;justify-content:space-between}
+.hero .card label,.hero .card>label:not(.chk),.hero .card .chk,.hero .card h2,.hero .card .sub,.hero .card .full,.hero .card .ok{margin-top:0;margin-bottom:0}
+.hero .card .form-note{margin:0;padding:8px 12px;font-size:12px}.hero .card .form-note~.ok{display:none}
+}
+@media(min-width:1201px) and (max-height:680px){
+.hero .card{top:20px!important;right:20px!important;bottom:20px!important;padding:20px}
+.hero .tag,.hero .copy{left:20px}
+}
 </style></head>
 
 
